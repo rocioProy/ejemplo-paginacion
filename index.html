@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sombras en el celuloide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ms+Madi&display=swap" rel="stylesheet">
+    <link rel="icon" href="imagenes/favicon/PasoliniCarpetaizq - copia.png" type="image/png">
+    <style>
+        
+        @font-face {
+            font-family: "periodico";
+            src: url(fuentes/cloister_black/CloisterBlack.ttf);
+        }
+        
+        *{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-decoration: none;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            line-height: 1.4;
+            color: #302116;
+        }
+
+        body{
+            background-image: url("imagenes/fondoMisterio.png");
+            background-size: cover;
+            background-position: center top;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        #wrapper{
+            width: 80%;
+            height: 505vh;
+            margin: 0 auto;
+            background-color: rgba(34, 29, 29, 0.641);
+            /*overflow: hidden;*/
+            
+        }
+
+
+/*Cabecera*/
+        header{
+            width: 100%;
+            height: 8%;
+            background-color: rgba(23, 22, 22, 0.471);
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            z-index: 999;
+        }
+        
+            nav{
+                width:80%;
+                height: 100%;
+                background-image: url(imagenes/cabeceraFondo.png);
+                background-position: center;
+                background-repeat: no-repeat;
+                display: flex;
+                justify-content: space-evenly;
+                align-items: center;
+                font-family: "periodico";
+                font-size: 15px;
+                border-bottom: 5px double black;
+                
+                
+                a{
+                    text-decoration: none;
+                    
+                }
+                
+            }
+
+            section[id]{
+                scroll-margin-top: 30%;
+            }
+        
+                   
+            main{
+                width: 80%;
+                height: 505vh;
+                margin: 0 auto;
+                padding-top: 120px;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: center;
+                row-gap: 100px;
+            }
+
+            .seccion_casos{
+                width: 90%;
+                height: 230px;
+                background-image: url(imagenes/fondoSection.png);
+                background-position: center;
+                background-repeat: no-repeat;
+                margin: 0 auto;
+                outline: .5px solid #e7c999;
+                
+                
+
+                 article{
+                    width: 100%;
+                    height: 100%;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    div{
+                        flex: 1;
+                        height: 100%;
+                        
+                        
+
+                        p{
+                            font-family: "Special Elite", system-ui;
+                            font-weight: 400;
+                            font-style: normal;
+                            font-size: 10px;
+                            text-align: justify;
+                        }
+
+                        h3{
+                            font-family: "Special Elite", system-ui;
+                            font-style: normal;
+                            padding-top: 10px;
+                            font-size: 15px;
+                            font-weight: bold;
+                            border-bottom: 2px solid black;
+
+                            span {
+                                opacity: 0;
+                                transition: opacity .05s linear;
+                            }
+
+
+                        }
+                
+
+                    }
+                }
+            /*Letras nombre*/
+                        #l1  { transition-delay: 1.40s; }
+                        #l2  { transition-delay: 1.45s; }
+                        #l3  { transition-delay: 1.50s; }
+                        #l4  { transition-delay: 1.55s; }
+                        #l5  { transition-delay: 1.60s; }
+                        #l6  { transition-delay: 1.65s; }
+                        #l7  { transition-delay: 1.70s; }
+                        #l8  { transition-delay: 1.75s; }
+
+                        #l9  { transition-delay: 1.80s; }
+                        #l10 { transition-delay: 1.85s; }
+                        #l11 { transition-delay: 1.90s; }
+                        #l12 { transition-delay: 1.95s; }
+                        #l13 { transition-delay: 2.00s; }
+                        #l14 { transition-delay: 2.05s; }
+                       
+                       
+                        #numero_caso{
+                            font-family: "Ms Madi", cursive;
+                            font-weight: 600;
+                            font-style: normal;
+                            font-size: 12px;
+                            color: rgb(15, 15, 75);
+                        }
+                
+            }
+
+                        .textos{
+                            width: 50%;
+                            height: 100%;
+                            row-gap: 10px;
+                            position: relative;
+                        }
+            /*Caja padre de la carpeta*/
+                        .textos_izquierda{
+                            
+                            padding-left: 25px;
+                            
+                        }
+                    /*Imagen de Marilyn*/
+                        img{
+                            height: 100%;
+                            width: 100%;
+                        }
+
+
+
+            /*Carpeta Marilyn*/
+            #carpeta_marilyn{
+                background-image: url(imagenes/CarpetaizqMarilyn.png);
+            }
+
+            .carpeta_izquierda{
+                position: absolute;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: 100% 100%;
+                top: -8%;
+                left: -1%;
+                z-index: 10;
+                width: 145%;
+                height: 110%;
+                transform: scaleY(1.2);
+                transition: left 1.8s ease;
+            }
+
+             .carpeta_derecha{
+                position: absolute;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: 100% 100%;
+                top: -8%;
+                right: -10%;
+                z-index: 10;
+                width: 145%;
+                height: 100%;
+                transform: scaleY(1.2);
+                transition: right 1.8s ease;
+            }
+
+            #section_marilyn{
+                position: sticky;
+                top: 180px;
+            }
+
+             #primer_video{
+                position: sticky;
+                top: 190px;
+            }
+
+            #section_natalie{
+                position: sticky;
+                top: 193px;
+            }
+            #section_dalia{
+                position: sticky;
+                top: 200px;
+            }
+
+           #segundo_video{
+                position: sticky;
+                top: 215px;
+            }
+
+            #section_george{
+                position: sticky;
+                top: 218px;
+            }
+            
+            #section_thomas{
+                position: sticky;
+                top: 230px;
+            }
+            
+            #section_virginia{
+                position: sticky;
+                top: 240px;
+            }
+            
+            #section_virginia{
+                position: sticky;
+                top: 245px;
+            }
+            
+            #section_paolo{
+                position: sticky;
+                top: 250px;
+            }
+
+            #section_marilyn {
+                z-index: 1;
+            }
+
+            #primer_video {
+                z-index: 2;
+            }
+
+            #section_natalie {
+                z-index: 3;
+            }
+
+            #section_dalia {
+                z-index: 4;
+            }
+
+            #segundo_video {
+                z-index: 5;
+            }
+
+            #section_george {
+                z-index: 6;
+
+            }
+            
+            #section_thomas {
+                z-index: 7;
+
+            }
+            
+            #section_virginia {
+                z-index: 8;
+
+            }
+            
+            #section_paolo {
+                z-index: 9;
+
+            }
+
+
+            #section_marilyn:hover{
+                #carpeta_marilyn{
+                    left: -185%;
+                }
+
+                #l1  { opacity: 1; transition-delay: 1.05s; }
+                #l2  { opacity: 1; transition-delay: 1.12s; }
+                #l3  { opacity: 1; transition-delay: 1.19s; }
+                #l4  { opacity: 1; transition-delay: 1.26s; }
+                #l5  { opacity: 1; transition-delay: 1.33s; }
+                #l6  { opacity: 1; transition-delay: 1.40s; }
+                #l7  { opacity: 1; transition-delay: 1.47s; }
+                #l8  { opacity: 1; transition-delay: 1.54s; }
+
+                #l9  { opacity: 1; transition-delay: 1.61s; }
+                #l10 { opacity: 1; transition-delay: 1.68s; }
+                #l11 { opacity: 1; transition-delay: 1.75s; }
+                #l12 { opacity: 1; transition-delay: 1.82s; }
+                #l13 { opacity: 1; transition-delay: 1.89s; }
+                #l14 { opacity: 1; transition-delay: 1.96s; }
+            }
+
+            /*video general*/
+            .video_caso{
+                width: 90%;
+                height: 230px;
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                align-items: center;                
+            }
+
+            .camara{
+                width: 50%;
+                height: 100%;
+                outline: .5px solid #e7c999;
+                background-size:cover;
+                background-position: center;
+                background-repeat: no-repeat;
+
+                
+            }
+
+            #camara_izquierda{
+                background-image: url(imagenes/Teatrovintage.png);
+                img{
+                    padding-top: 3px;
+                    padding-left: 3px;
+                    padding-bottom: 3px;
+                }
+            }
+
+            #camara_derecha{
+                background-image: url(imagenes/Teatrovintage.png);
+                img{
+                    padding-top: 3px;
+                    padding-right: 3px;
+                    padding-bottom: 3px;
+                }
+            }
+            
+            .video_caso video{
+                width: 50%;
+                height: 100%;
+                object-fit: fill;
+                box-shadow: 2px 3px 10px rgba(245, 245, 245, 0.684);
+                
+            }
+
+        /*Sección Natalie*/
+
+        /*Letras nombre*/
+            #n1  { transition-delay: 1.05s; }
+            #n2  { transition-delay: 1.10s; }
+            #n3  { transition-delay: 1.15s; }
+            #n4  { transition-delay: 1.20s; }
+            #n5  { transition-delay: 1.25s; }
+            #n6  { transition-delay: 1.30s; }
+            #n7  { transition-delay: 1.35s; }
+            #n8  { transition-delay: 1.40s; }
+
+            #n9  { transition-delay: 1.45s; }
+            #n10 { transition-delay: 1.50s; }
+            #n11 { transition-delay: 1.55s; }
+            #n12 { transition-delay: 1.60s; }
+            
+           
+            .textos_derecha{
+                padding-right: 25px;
+            }
+
+             
+
+            #section_natalie:hover{
+                #carpeta_natalie{
+                    right: -185%;
+                }
+
+                #n1  { opacity: 1;}
+                #n2  { opacity: 1;}
+                #n3  { opacity: 1;}
+                #n4  { opacity: 1;}
+                #n5  { opacity: 1;}
+                #n6  { opacity: 1;}
+                #n7  { opacity: 1;}
+                #n8  { opacity: 1;}
+
+                #n9  { opacity: 1;}
+                #n10 { opacity: 1;}
+                #n11 { opacity: 1;}
+                #n12 { opacity: 1;}
+            }
+
+            .fecha{
+                font-weight: bold;
+            }
+    
+            
+            #carpeta_natalie{
+                background-image: url(imagenes/carpetaNataliderch.png);
+            }
+
+
+    /*Sección Dalia*/               
+            #carpeta_dalia{
+                background-image: url(imagenes/carpetaDaliaIzqr.png);
+            }
+
+            /*Letras Dalia*/
+            #d1  { transition-delay: 1.05s; }
+            #d2  { transition-delay: 1.10s; }
+            #d3  { transition-delay: 1.15s; }
+            #d4  { transition-delay: 1.20s; }
+            #d5  { transition-delay: 1.25s; }
+            #d8  { transition-delay: 1.30s; }
+            #d9  { transition-delay: 1.35s; }
+            #d10 { transition-delay: 1.40s; }
+            #d11 { transition-delay: 1.45s; }
+            #d12 { transition-delay: 1.50s; }
+            #d13 { transition-delay: 1.55s; }
+
+             #section_dalia:hover{
+                #carpeta_dalia{
+                    left: -185%;
+                }
+
+                #d1  { opacity: 1;}
+                #d2  { opacity: 1;}
+                #d3  { opacity: 1;}
+                #d4  { opacity: 1;}
+                #d5  { opacity: 1;}
+                #d8  { opacity: 1;}
+
+                #d9  { opacity: 1;}
+                #d10 { opacity: 1;}
+                #d11 { opacity: 1;}
+                #d12 { opacity: 1;}
+                #d13 { opacity: 1;}
+            }
+
+    /*Sección George Reeves*/
+             /*Letras George*/
+            #g1  { transition-delay: 1.05s; }
+            #g2  { transition-delay: 1.10s; }
+            #g3  { transition-delay: 1.15s; }
+            #g4  { transition-delay: 1.20s; }
+            #g5  { transition-delay: 1.25s; }
+            #g6  { transition-delay: 1.30s; }
+            #g7  { transition-delay: 1.35s; }
+            #g8  { transition-delay: 1.40s; }
+            #g9  { transition-delay: 1.45s; }
+            #g10  { transition-delay: 1.50s; }
+            #g11  { transition-delay: 1.55s; }
+            #g12  { transition-delay: 1.60s; }
+            #g13  { transition-delay: 1.65s; }
+            #g14  { transition-delay: 1.70s; }
+
+            #carpeta_george{
+                background-image: url(imagenes/carpetaGeorgeDrch.png);
+            }
+
+             #section_george:hover{
+                #carpeta_george{
+                    right: -185%;
+                }
+                
+                #g1  { opacity: 1; }
+                #g2  { opacity: 1; }
+                #g3  { opacity: 1; }
+                #g4  { opacity: 1; }
+                #g5  { opacity: 1; }
+                #g6  { opacity: 1; }
+                #g7  { opacity: 1; }
+                #g8  { opacity: 1; }
+                #g9  { opacity: 1; }
+                #g10 { opacity: 1; }
+                #g11 { opacity: 1; }
+                #g12 { opacity: 1; }
+                #g13 { opacity: 1; }
+                #g14 { opacity: 1; }
+             }
+
+    /*Sección Thomas Ince*/
+             /*Letras Thomas*/
+            #t1  { transition-delay: 1.05s; }
+            #t2  { transition-delay: 1.10s; }
+            #t3  { transition-delay: 1.15s; }
+            #t4  { transition-delay: 1.20s; }
+            #t5  { transition-delay: 1.25s; }
+            #t6  { transition-delay: 1.30s; }
+            #t7  { transition-delay: 1.35s; }
+            #t8  { transition-delay: 1.40s; }
+            #t9  { transition-delay: 1.45s; }
+            #t10  { transition-delay: 1.50s; }
+            #t11  { transition-delay: 1.55s; }
+            
+
+            #carpeta_thomas{
+                background-image: url(imagenes/ThomasCarpetaIz.png);
+            }
+
+             #section_thomas:hover{
+                #carpeta_thomas{
+                    left: -185%;
+                }
+                
+                #t1  { opacity: 1; }
+                #t2  { opacity: 1; }
+                #t3  { opacity: 1; }
+                #t4  { opacity: 1; }
+                #t5  { opacity: 1; }
+                #t6  { opacity: 1; }
+                #t7  { opacity: 1; }
+                #t8  { opacity: 1; }
+                #t9  { opacity: 1; }
+                #t10 { opacity: 1; }
+                #t11 { opacity: 1; }
+             }
+
+
+/*Sección Virginia Rappe*/
+             /*Letras Virginia*/
+            #v1  { transition-delay: 1.05s; }
+            #v2  { transition-delay: 1.10s; }
+            #v3  { transition-delay: 1.15s; }
+            #v4  { transition-delay: 1.20s; }
+            #v5  { transition-delay: 1.25s; }
+            #v6  { transition-delay: 1.30s; }
+            #v7  { transition-delay: 1.35s; }
+            #v8  { transition-delay: 1.40s; }
+            #v9  { transition-delay: 1.45s; }
+            #v10  { transition-delay: 1.50s; }
+            #v11  { transition-delay: 1.55s; }
+            #v12  { transition-delay: 1.60s; }
+            #v13  { transition-delay: 1.65s; }
+            #v14  { transition-delay: 1.70s; }
+
+            #carpeta_virginia{
+                background-image: url(imagenes/VirginiaRappe-derecha.png);
+            }
+
+             #section_virginia:hover{
+                #carpeta_virginia{
+                    right: -185%;
+                }
+                
+                #v1  { opacity: 1; }
+                #v2  { opacity: 1; }
+                #v3  { opacity: 1; }
+                #v4  { opacity: 1; }
+                #v5  { opacity: 1; }
+                #v6  { opacity: 1; }
+                #v7  { opacity: 1; }
+                #v8  { opacity: 1; }
+                #v9  { opacity: 1; }
+                #v10 { opacity: 1; }
+                #v11 { opacity: 1; }
+                #v12 { opacity: 1; }
+                #v13 { opacity: 1; }
+                #v14 { opacity: 1; }
+             }
+
+
+        /*Sección Pier P. Pasolini*/
+             /*Letras Virginia*/
+            #p1  { transition-delay: 1.05s; }
+            #p2  { transition-delay: 1.10s; }
+            #p3  { transition-delay: 1.15s; }
+            #p4  { transition-delay: 1.20s; }
+            #p5  { transition-delay: 1.25s; }
+            #p6  { transition-delay: 1.30s; }
+            #p7  { transition-delay: 1.35s; }
+            #p8  { transition-delay: 1.40s; }
+            #p9  { transition-delay: 1.45s; }
+            #p10  { transition-delay: 1.50s; }
+            #p11  { transition-delay: 1.55s; }
+            #p12  { transition-delay: 1.60s; }
+            #p13  { transition-delay: 1.65s; }
+            #p14  { transition-delay: 1.70s; }
+            #p15  { transition-delay: 1.75s; }
+
+            #carpeta_paolo{
+                background-image: url(imagenes/PasoliniCarpetaizq.png);
+            }
+
+             #section_paolo:hover{
+                #carpeta_paolo{
+                    left: -185%;
+                }
+                
+                #p1  { opacity: 1; }
+                #p2  { opacity: 1; }
+                #p3  { opacity: 1; }
+                #p4  { opacity: 1; }
+                #p5  { opacity: 1; }
+                #p6  { opacity: 1; }
+                #p7  { opacity: 1; }
+                #p8  { opacity: 1; }
+                #p9  { opacity: 1; }
+                #p10 { opacity: 1; }
+                #p11 { opacity: 1; }
+                #p12 { opacity: 1; }
+                #p13 { opacity: 1; }
+                #p14 { opacity: 1; }
+                #p15 { opacity: 1; }
+             }
+
+
+
+
+
+
+
+        /*Telón*/
+                .pantalla {
+                    width: 50%;
+                    height: 100%;
+                    position: relative;
+                    overflow: hidden;
+                }
+
+                .pantalla video {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: fill;
+                }
+
+                .telon {
+                    position: absolute;
+                    inset: 0;
+                    display: flex;
+                    flex-direction: column;
+                    z-index: 2;
+                    pointer-events: none;
+                }
+
+                .pliegue {
+                    height: 23%;
+                    flex-shrink: 0;
+                    transition: height 1.5s ease;
+
+                    background-size: 100% 100%;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                }
+
+                .pliegue1 { 
+                    background-image: url("imagenes/pliegues/pliegueArriba.png");
+                    transition-delay: 0s;
+                    height: 20%;
+                    flex-shrink: 0;
+                    position: relative;
+                    z-index: 10; 
+                }
+
+                .pliegue2 { transition-delay: 0s; }
+                .pliegue3 { transition-delay: 0.3s; }
+                .pliegue4 { transition-delay: 0.6s; }
+                .pliegue5 { transition-delay: 0.9s; }
+                .pliegue6 { transition-delay: 1.2s; }
+                .pliegue7 { transition-delay: 1.5s; }
+
+
+
+                .pliegue2,
+                .pliegue3,
+                .pliegue4,
+                .pliegue5,
+                .pliegue6,
+                .pliegue7  {
+                    margin-top: -20px;
+                    background-image: url("imagenes/pliegues/pliegues.png");
+                    transition: height 1.5s ease, transform 1.5s ease;
+                }
+
+                .pliegue1 {
+                    z-index: 10;
+                }
+
+                .pliegue2 {
+                    z-index: 6;
+                }
+
+                .pliegue3 {
+                    z-index: 5;
+                }
+
+                .pliegue4 {
+                    z-index: 4;
+                }
+
+                .pliegue5 {
+                    z-index: 3;
+                }
+
+                .pliegue6 {
+                    z-index: 2;
+                }
+
+                .pliegue7 {
+                    z-index: 1;
+                }
+
+                .pantalla:hover{
+                    .pliegue {
+                        height: 8px;
+                    }
+                    .pliegue1 { 
+                        height: 20%;
+                        transition-delay: 1.2s; }
+                    .pliegue2 { transition-delay: 1.5s; }
+                    .pliegue3 { transition-delay: 1.2s; }
+                    .pliegue4 { transition-delay: 0.9s; }
+                    .pliegue5 { transition-delay: 0.6s; }
+                    .pliegue6 { transition-delay: 0.3s; }
+                    .pliegue7 { transition-delay: 0s; }
+                } 
+
+
+                #primer_video:hover .pliegue2,
+                #primer_video:hover .pliegue3,
+                #primer_video:hover .pliegue4,
+                #primer_video:hover .pliegue5,
+                #primer_video:hover .pliegue6,
+                #primer_video:hover .pliegue7  {
+                    transform: translateY(-35px);
+                }
+
+                #segundo_video:hover .pliegue2,
+                #segundo_video:hover .pliegue3,
+                #segundo_video:hover .pliegue4,
+                #segundo_video:hover .pliegue5,
+                #segundo_video:hover .pliegue6,
+                #segundo_video:hover .pliegue7  {
+                    transform: translateY(-35px);
+                }
+
+            
+            
+            #formuario{
+                width: 90%;
+                height: 40%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+                
+                #boton_formulario{
+                width: 40%;
+                height: 30%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                border: none;
+                border-radius: 5px;
+                background-image: url(imagenes/cabeceraFondo.png);
+                background-size: 100% 100%;
+                background-position: center;
+                background-repeat: no-repeat;
+                font-family: "periodico";
+                font-size: 15px;
+                outline: 1px solid #302116;  /* puntadas */
+                outline-offset: -4px;        
+                /*border: 3px double #302116;*/
+                margin-top: -20px;
+            }
+
+    
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <nav>
+                <a class="enlace_casos" href="#section_marilyn">Marilyn Monroe</a>
+                <a class="enlace_casos" href="#section_natalie">Natalie Wood</a>
+                <a class="enlace_casos" href="#section_dalia">La Dalia Negra</a>
+                <a class="enlace_casos" href="#section_george">George Reeves</a>
+                <a class="enlace_casos" href="#section_thomas">Thomas Ince</a>
+                <a class="enlace_casos" href="#section_virginia">Virginia Rappe</a>
+                <a class="enlace_casos" href="#section_paolo">Pier Paolo Pasolini</a>
+            </nav>
+        </header>
+        <main>
+            <section class="seccion_casos igor" id="section_marilyn">
+                <article class="caja_caso" id="marilyn">
+                    <div class="textos textos_izquierda">
+                        <div class="carpeta_izquierda" id="carpeta_marilyn"></div>
+                        <h3>
+                            <span id="l1">M</span>
+                            <span id="l2">a</span>
+                            <span id="l3">r</span>
+                            <span id="l4">i</span>
+                            <span id="l5">l</span>
+                            <span id="l6">y</span>
+                            <span id="l7">n</span>
+                            <span id="l8">&nbsp;</span>
+                            <span id="l9">M</span>
+                            <span id="l10">o</span>
+                            <span id="l11">n</span>
+                            <span id="l12">r</span>
+                            <span id="l13">o</span>
+                            <span id="l14">e</span>
+                        </h3>
+                        <p id="numero_caso">Caso: 87-13565</p>
+                        <p><span class="fecha">Fecha:</span> 4 de agosto de 1962</p>
+                        <p>Marilyn Monroe, a los 36 años de edad, fue hallada inconsciente en su casa de Brentwood en California, pero no pudieron hacer nada por su vida. Se cerró el caso como suicidio por sobredosis, pero surgieron dudas debido a diferentes discrepancias sobre la hora de la muerte, aspectos anómalos en la posición del cuerpo o la visita de Robert Kennedy a su casa esa misma noche, alimentando la leyenda de que Marilyn conocía secretos de estado. No se han encontrado evidencias de que fuera un asesinato, pero sí de que  las circunstancias de su muerte fueron deliberadamente encubiertas.</p>
+                    </div>
+                    <div id="foto">
+                        <img src="imagenes/marilyn-monroe.png" alt="">
+                    </div>
+                </article>
+            </section>
+            <div class="video_caso" id="primer_video">
+                <div class="camara" id="camara_izquierda">
+                    <img src="vídeos/camara_proyector_animado_izq.gif" alt="#">
+                </div>
+<!--Código telón-->
+                <div class="pantalla">
+                    <video autoplay muted loop>
+                        <source src="vídeos/Vintage_archival_film_video_scenes_1b8a1df0.mp4"
+                                type="video/mp4">
+                    </video>
+            
+                    <div class="telon">
+                        <div class="pliegue pliegue1"></div>
+                        <div class="pliegue pliegue2"></div>
+                        <div class="pliegue pliegue3"></div>
+                        <div class="pliegue pliegue4"></div>
+                        <div class="pliegue pliegue5"></div>
+                        <div class="pliegue pliegue6"></div>
+                        <div class="pliegue pliegue7"></div>
+                    </div>
+                </div>
+<!--Fin código telón-->
+            </div>
+            
+            <section class="seccion_casos igor" id="section_natalie">
+                <article class="caja_caso" id="natalie">
+                    <div id="foto_izquierda">
+                        <img src="imagenes/natalie-wood(1).png" alt="#">
+                    </div>
+                    <div class="textos textos_derecha">
+                        <h3>
+                            <span id="n1">N</span>
+                            <span id="n2">a</span>
+                            <span id="n3">t</span>
+                            <span id="n4">a</span>
+                            <span id="n5">l</span>
+                            <span id="n6">i</span>
+                            <span id="n7">e</span>
+                            <span id="n8">&nbsp;</span>
+                            <span id="n9">W</span>
+                            <span id="n10">o</span>
+                            <span id="n11">o</span>
+                            <span id="n12">d</span>
+                            
+                        </h3>
+                        <p id="numero_caso">Caso: 87-26589</p>
+                        <p><span class="fecha">Fecha:</span> 29 de noviembre de 1981</p>
+                        <p>Natalie Wood estaba a bordo del yate junto a su esposo, el actor Robert Wagner, su compañero de reparto Christopher Walken y el capitán del barco, Dennis Davern. Wood desapareció durante la noche; su cuerpo fue hallado flotando a la mañana siguiente. Se certificó como un ahogamiento accidental, con la hipótesis de que resbaló al intentar subir a una lancha auxiliar. En 2011 la policía de Los Ángeles anunció por sorpresa la reapertura del caso, ya que nuevos testigos habían asegurado que la noche en la que murió la actriz hubo una discusión en el yate. El capitán del barco, Dennis Davern, cambió su testimonio inicial y declaró que efectivamente había presenciado una pelea entre Wood y su esposo.
+                        </p>
+                        <div class="carpeta_derecha" id="carpeta_natalie"></div>
+                    </div>
+                    
+                </article>
+            </section>
+
+            <section class="seccion_casos" id="section_dalia">
+                <article class="caja_caso" id="dalia">
+                    <div class="textos textos_izquierda">
+                        <div class="carpeta_izquierda" id="carpeta_dalia"></div>
+                        <h3>
+                            <span id="d1">D</span>
+                            <span id="d2">a</span>
+                            <span id="d3">l</span>
+                            <span id="d4">i</span>
+                            <span id="d5">a</span>
+                            <span id="d8">&nbsp;</span>
+                            <span id="d9">N</span>
+                            <span id="d10">e</span>
+                            <span id="d11">g</span>
+                            <span id="d12">r</span>
+                            <span id="d13">a</span>
+                        </h3>
+                        <p id="numero_caso">Caso: 87-35688</p>
+                        <p><span class="fecha">Fecha:</span> 15 de enero de 1947</p>
+                        <p>El cuerpo de Elizabeth Short, más conocida como La Dalia Negra, fue encontrado mutilado en la ciudad de Los Ángeles. En total hubo 22 sospechosos del crimen, como George Hodel, un médico de Los Ángeles o Leslie Dillon, un asistente de funeraria que escribió a la policía ofreciendo información sobre el caso y demostrando conocimientos detallados que no se habían hecho públicos, pero no se encontraron pruebas concluyentes para procesar a ninguno de ellos. Hubo 250 policías asignados al caso. Se denominó La Dalia Negra por el caracter oscuro del asesinato y un juego de palabras con La Dalia Azul, una película estrenada hacía poco tiempo. </p>
+                    </div>
+                    <div id="foto">
+                        <img src="imagenes/dalia-negra.png" alt="">
+                    </div>
+                </article>
+            </section>
+            <div class="video_caso" id="segundo_video">
+                <div class="pantalla">
+                    <video autoplay muted loop>
+                        <source src="vídeos/Man_emerging.mp4" type="video/mp4">
+                    </video>
+                    <div class="telon">
+                        <div class="pliegue pliegue1"></div>
+                        <div class="pliegue pliegue2"></div>
+                        <div class="pliegue pliegue3"></div>
+                        <div class="pliegue pliegue4"></div>
+                        <div class="pliegue pliegue5"></div>
+                        <div class="pliegue pliegue6"></div>
+                        <div class="pliegue pliegue7"></div>
+                    </div>
+                </div>
+                <div class="camara" id="camara_derecha">
+                    <img src="vídeos/camara_proyector_derecha.gif" alt="#">
+                </div>
+            </div>
+
+            <section class="seccion_casos" id="section_george">
+                <article class="caja_caso" id="george">
+                    <div id="foto_izquierda">
+                        <img src="imagenes/george-reeves-.png" alt="#">
+                    </div>
+                    <div class="textos textos_derecha">
+                        <h3>
+                            <span id="g1">G</span>
+                            <span id="g2">e</span>
+                            <span id="g3">o</span>
+                            <span id="g4">r</span>
+                            <span id="g5">g</span>
+                            <span id="g6">e</span>
+                            <span id="g7">&nbsp;</span>
+                            <span id="g8"></span>
+                            <span id="g9">R</span>
+                            <span id="g10">e</span>
+                            <span id="g11">e</span>
+                            <span id="g12">v</span>
+                            <span id="g13">e</span>
+                            <span id="g14">s</span>
+                            
+                        </h3>
+                        <p id="numero_caso">Caso: 87-58967</p>
+                        <p><span class="fecha">Fecha:</span> 16 de junio de 1959</p>
+                        <p>George Reeves, recordado por su papel de Superman en la televisión norteamericana de los años 50, murió por una herida de bala en la cabeza. La versión oficial fua la de suicidio. La ausencia de una nota de despedida, la falta de huellas en el arma, las contusiones encontradas en su cuerpo y las contradicciones en los testimonios alimentaron las dudas sobre la investigación. Surgieron diversas teorías que apuntaban a un posible asesinato relacionado con sus conflictos sentimentales y personas influyentes de Hollywood.
+                        </p>
+                        <div class="carpeta_derecha" id="carpeta_george"></div>
+                    </div>
+                    
+                </article>
+            </section>
+
+            <section class="seccion_casos" id="section_thomas">
+                <article class="caja_caso" id="thomas">
+                    <div class="textos textos_izquierda">
+                        <div class="carpeta_izquierda" id="carpeta_thomas"></div>
+                        <h3>
+                            <span id="t1">T</span>
+                            <span id="t2">h</span>
+                            <span id="t3">o</span>
+                            <span id="t4">m</span>
+                            <span id="t5">a</span>
+                            <span id="t6">s</span>
+                            <span id="t7">&nbsp;</span>
+                            <span id="t8">I</span>
+                            <span id="t9">n</span>
+                            <span id="t10">c</span>
+                            <span id="t11">e</span>
+                            
+                        </h3>
+                        <p id="numero_caso">Caso: 87-57892</p>
+                        <p><span class="fecha">Fecha:</span> 19 de noviembre de 1924</p>
+                        <p>Thomas Harper Ince murió a los 44 años de edad, oficialmente por insuficiencia cardíaca, tras una fiesta en el yate de William Randolph Hearst. Los rumores apuntaba a que habría sido Hearst que creía estar disparando a Charles Chaplin que, según contaban, estaba con su mujer. De todos los invitados al yate solo interrogaron a un médico, que dijo que Ince se encontraba mal de una indigestión. Poco tiempo después de la muerte, el asistente personal de Chaplin cuenta que él vió perfectamente que Ince tenía un agujero de bala en la frente. Es cuando se inicia la investigación. Existen varias versiones sobre su muerte. </p>
+                    </div>
+                    <div id="foto">
+                        <img src="imagenes/thomas-Ince.png" alt="">
+                    </div>
+                </article>
+            </section>
+
+            <section class="seccion_casos" id="section_virginia">
+                <article class="caja_caso" id="virginia">
+                    <div id="foto_izquierda">
+                        <img src="imagenes/virginia-rappe.png" alt="#">
+                    </div>
+                    <div class="textos textos_derecha">
+                        <h3>
+                            <span id="v1">V</span>
+                            <span id="v2">i</span>
+                            <span id="v3">r</span>
+                            <span id="v4">g</span>
+                            <span id="v5">i</span>
+                            <span id="v6">n</span>
+                            <span id="v7">i</span>
+                            <span id="v8">a</span>
+                            <span id="v9">&nbsp;</span>
+                            <span id="v10">R</span>
+                            <span id="v11">a</span>
+                            <span id="v12">p</span>
+                            <span id="v13">p</span>
+                            <span id="v14">e</span>
+                            
+                        </h3>
+                        <p id="numero_caso">Caso: 87-58967</p>
+                        <p><span class="fecha">Fecha:</span> 16 de junio de 1959</p>
+                        <p>Virginia Rappe falleció el 9 de septiembre de 1921, según las fuentes oficiales, a causa de una peritonitis tras una rotura de vejiga. Asistió a una fiesta organizada por Roscoe "Fatty" Arbuckle. Éste fue absuelto tras tres juicios, pero el escándalo destruyó su carrera, convirtiéndose en uno de los primeros escándalos de Hollywood. Las acusaciones, los testimonios contradictorios y la presión de la prensa, entre ellos los periódicos de William Randolph Hearst, desataron un escándalo sin precedentes que deribó en el Código Hays de censura cinematográfica. 
+                        </p>
+                        <div class="carpeta_derecha" id="carpeta_virginia"></div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="seccion_casos" id="section_paolo">
+                <article class="caja_caso" id="paolo">
+                    <div class="textos textos_izquierda">
+                        <div class="carpeta_izquierda" id="carpeta_paolo"></div>
+                        <h3>
+                            <span id="p1">P</span>
+                            <span id="p2">i</span>
+                            <span id="p3">e</span>
+                            <span id="p4">r</span>
+                            <span id="p5">&nbsp;</span>
+                            <span id="p6">P.</span>
+                            <span id="p7">&nbsp;</span>
+                            <span id="p8">P</span>
+                            <span id="p9">a</span>
+                            <span id="p10">s</span>
+                            <span id="p11">o</span>
+                            <span id="p12">l</span>
+                            <span id="p13">i</span>
+                            <span id="p14">n</span>
+                            <span id="p15">i</span>
+                            
+                        </h3>
+                        <p id="numero_caso">Caso: 87-98563</p>
+                        <p><span class="fecha">Fecha:</span> 2 de noviembre de 1975</p>
+                        <p>Pier Paolo Pasolini, de 53 años, fue encontrado asesinado cerca de Roma. Giuseppe "Pino" Pelosi, un joven de 17 años, confesó el crimen y fue condenado. En 2005 se retractó asegurando que tres desconocidos habían sido los verdaderos asesinos. Pasolini fue un intelectual marxista y crítico del fascismo, la corrupción y los poderes políticos. Su asesinato alimentó teorías sobre una posible conspiración política vinculada a los secretos que investigaba para su nueva novela. Nunca ha sido demostrado. En noviembre de 2026 se ha reabierto el caso ante la aparición de nuevas pruebas y el testimonio de un policía que participó en las investigaciones.  </p>
+                    </div>
+                    <div id="foto">
+                        <img src="imagenes/Pier-Paolo-Pasolini.png" alt="">
+                    </div>
+                </article>
+            </section>
+            
+            
+            <section id="formuario">
+                <a href="https://forms.gle/oC6SmtoJJGyZDkRy9" id="boton_formulario">Formulario</a>
+            </section>
+        </main>
+
+    </div>
+</body>
+</html>
+
+
+
